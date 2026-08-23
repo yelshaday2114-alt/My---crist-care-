@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christ Care ✝️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>✝️ Christ Care</h1>
+    <p>Christian Guidance & Counseling</p>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <h2>Welcome to Christ Care ❤️</h2>
+      <p>
+        A safe place to talk, pray, receive encouragement,
+        and find guidance through God's Word.
+      </p>
+
+      <button onclick="openChat()">💬 Talk to Christ Care</button>
+    </section>
+
+    <section class="features">
+
+      <div class="card">
+        <span>💬</span>
+        <h3>Counseling</h3>
+        <p>Share what is on your heart and receive guidance.</p>
+      </div>
+
+      <div class="card">
+        <span>📖</span>
+        <h3>Bible</h3>
+        <p>Find Bible verses for different situations.</p>
+      </div>
+
+      <div class="card">
+        <span>🙏</span>
+        <h3>Prayer</h3>
+        <p>Take a moment to pray and connect with God.</p>
+      </div>
+
+      <div class="card">
+        <span>❤️</span>
+        <h3>Encouragement</h3>
+        <p>Receive words of hope and encouragement.</p>
+      </div>
+
+    </section>
+
+    <section id="chatSection" class="chat-box">
+
+      <div class="chat-header">
+        <h2>🤖 Christ Care Bot</h2>
+        <p>I'm here to listen ❤️</p>
+      </div>
+
+      <div id="messages">
+        <div class="bot-message">
+          👋 ሰላም! እኔ Christ Care ነኝ።
+          <br><br>
+          የሚያስጨንቅሽን ነገር ንገሪኝ።
+          በመጽሐፍ ቅዱስ መርሆች መሠረት
+          ለማበረታታት እሞክራለሁ። ❤️🙏
+        </div>
+      </div>
+<div class="quick-buttons">
+  <button onclick="quickMessage('🙏 ጸሎት እፈልጋለሁ')">🙏 Prayer</button>
+  <button onclick="quickMessage('📖 Bible verse እፈልጋለሁ')">📖 Bible</button>
+  <button onclick="quickMessage('❤️ ማበረታቻ እፈልጋለሁ')">❤️ Encouragement</button>
+  <button onclick="quickMessage('😔 በጣም አዝኛለሁ')">😔 I'm Sad</button>
+</div>
+      <div class="chat-input">
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Write your message..."
+        >
+
+        <button onclick="sendMessage()">➤</button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Christ Care ✝️ | God is our hope ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

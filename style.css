@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f7f3ff;
+  color: #292039;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #5b1a91, #8e44ad);
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+header h1 {
+  font-size: 30px;
+  margin-bottom: 7px;
+}
+
+header p {
+  opacity: 0.9;
+}
+
+/* Main */
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 45px 20px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+}
+
+.hero h2 {
+  color: #6a1b9a;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+.hero button {
+  margin-top: 25px;
+  padding: 13px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #6a1b9a;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background: #48116c;
+  transform: translateY(-2px);
+}
+
+/* Cards */
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.card {
+  background: white;
+  padding: 25px 15px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.07);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card span {
+  font-size: 35px;
+}
+
+.card h3 {
+  margin: 12px 0 8px;
+  color: #6a1b9a;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Chat */
+.chat-box {
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.chat-header {
+  background: linear-gradient(135deg, #6a1b9a, #8e44ad);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.chat-header h2 {
+  margin-bottom: 5px;
+}
+
+#messages {
+  height: 350px;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.bot-message,
+.user-message {
+  max-width: 80%;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 18px;
+  line-height: 1.5;
+}
+
+.bot-message {
+  background: #eee5f7;
+  border-bottom-left-radius: 5px;
+}
+
+.user-message {
+  background: #6a1b9a;
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 5px;
+}
+
+.chat-input {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  border-top: 1px solid #eee;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 13px 17px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  outline: none;
+}
+
+.chat-input button {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #6a1b9a;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #2d1740;
+  color: white;
+  margin-top: 20px;
+}
+
+/* Mobile */
+@media (max-width: 750px) {
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 450px) {
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 20px 12px;
+  }
+
+  #messages {
+    height: 320px;
+  }
+}
+.quick-buttons {
+  display: flex;
+  gap: 8px;
+  padding: 12px 15px 0;
+  overflow-x: auto;
+}
+
+.quick-buttons button {
+  border: 1px solid #6a1b9a;
+  background: #f7f3ff;
+  color: #6a1b9a;
+  padding: 9px 13px;
+  border-radius: 20px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.quick-buttons button:hover {
+  background: #6a1b9a;
+  color: white;
+}
